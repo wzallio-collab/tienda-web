@@ -1,0 +1,1102 @@
+[
+  {
+    "nombre": "Nature's Variety No grain Adult Sterilised Pollo para gatos",
+    "imagen": "imagenes/nature/producto_0.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "14.95€"
+      },
+      {
+        "peso": "3kg",
+        "precio": "28.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "47.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Adult Sterilised Salmón Noruego pienso para gatos",
+    "imagen": "imagenes/nature/producto_1.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "15.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "99.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Adult Sterilized Pavo pienso para gatos",
+    "imagen": "imagenes/nature/producto_2.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "14.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "88.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos de Pavo, Atún, Pollo y Salmón Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_3.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "12.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "23.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos de Pollo o Pavo Sobre en Salsa para gatos adultos",
+    "imagen": "imagenes/nature/producto_4.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "11.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "22.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Adult Mini Salmón pienso para perros",
+    "imagen": "imagenes/nature/producto_5.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "9.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "93.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Adult Mini Pollo pienso para perros",
+    "imagen": "imagenes/nature/producto_6.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "14.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "92.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Adult Sterilised Salmón pienso para gatos",
+    "imagen": "imagenes/nature/producto_7.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "15.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "94.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Adult Selección de Pescados Bocaditos de Atún y Salmón Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_8.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "11.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "22.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Adult Sterilized Pollo pienso para gatos",
+    "imagen": "imagenes/nature/producto_9.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "12.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "52.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Adult Medium Paté sobre para perros",
+    "imagen": "imagenes/nature/producto_10.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "12.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "60.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Adult Pollo pienso para gatos",
+    "imagen": "imagenes/nature/producto_11.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "15.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "98.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Kitten Pollo pienso para gatos",
+    "imagen": "imagenes/nature/producto_12.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "17.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "107.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Kitten Bocaditos de Pollo y Salmón Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_13.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "23.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Adult Medium Maxi Salmón pienso para perros",
+    "imagen": "imagenes/nature/producto_14.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "28.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "123.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Adult Mini Paté sobre para perros",
+    "imagen": "imagenes/nature/producto_15.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "8.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "38.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Adult Mini Pollo pienso para perros",
+    "imagen": "imagenes/nature/producto_16.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "5.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "92.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Puppy Medium Maxi Salmón pienso para perros",
+    "imagen": "imagenes/nature/producto_17.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "28.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "78.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Adult Salmón Noruego pienso para gatos",
+    "imagen": "imagenes/nature/producto_18.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "16.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "105.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grain Puppy Mini Pollo pienso para perros",
+    "imagen": "imagenes/nature/producto_19.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "5.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "39.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos de Bacalao o Pez Oceánico Sobre en Salsa para gatos adultos",
+    "imagen": "imagenes/nature/producto_20.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "23.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Puppy Mini Salmón Noruego pienso para cachorros",
+    "imagen": "imagenes/nature/producto_21.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "5.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos de Pavo y Atún Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_22.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "23.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety No Grain Adult Medium Maxi Pollo pienso para perros",
+    "imagen": "imagenes/nature/producto_23.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "26.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "117.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grain Adult Mini Pavo pienso para perros",
+    "imagen": "imagenes/nature/producto_24.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "14.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "27.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Adult pollo sobre para gatos",
+    "imagen": "imagenes/nature/producto_25.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "34.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 70 g Original Adult pollo sobre para gatos",
+    "imagen": "imagenes/nature/producto_26.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "70g",
+        "precio": "17.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Barritas Ternera snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_27.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "22.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 85 g Barritas Ternera snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_28.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "85g",
+        "precio": "4.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Adult buey y pollo sobre para gatos",
+    "imagen": "imagenes/nature/producto_29.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "34.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Barritas Salmón snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_30.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "24.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 85 g Barritas Salmón snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_31.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "85g",
+        "precio": "4.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos Meat Bites Pollo Liofilizado para perros",
+    "imagen": "imagenes/nature/producto_32.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "7.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Barritas Pollo snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_33.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "24.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 85 g Barritas Pollo snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_34.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "85g",
+        "precio": "4.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Barritas Pavo snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_35.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.99€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "22.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 85 g Barritas Pavo snacks superfood para perros",
+    "imagen": "imagenes/nature/producto_36.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "85g",
+        "precio": "3.99€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 20 g Bocaditos Meat Bites Pollo Liofilizado para perros",
+    "imagen": "imagenes/nature/producto_37.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "20g",
+        "precio": "1.50€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Adult Pollo Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_38.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.50€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Adult Mini Pescado Blanco pienso para perros",
+    "imagen": "imagenes/nature/producto_39.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "14.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "27.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Mini Adult pollo sobre para perros",
+    "imagen": "imagenes/nature/producto_40.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "2.50€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "50.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Adult Salmón sobre en salsa para gatos",
+    "imagen": "imagenes/nature/producto_41.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.50€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 85 g Adult Salmón sobre en salsa para gatos",
+    "imagen": "imagenes/nature/producto_42.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "85g",
+        "precio": "1.50€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Medium/Maxi Adult Variety pollo sobre para perros",
+    "imagen": "imagenes/nature/producto_43.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.60€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "82.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos de Atún Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_44.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.50€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grain Adult Medium Maxi Pollo pienso para perros",
+    "imagen": "imagenes/nature/producto_45.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "24.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "127.98€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Medium/Maxi Adult pavo sobre para perros",
+    "imagen": "imagenes/nature/producto_46.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.60€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "82.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Meat Bites Bocaditos de Pavo Liofilizado para perros",
+    "imagen": "imagenes/nature/producto_47.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.50€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "7.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Mini Adult Variety pavo sobre para perros",
+    "imagen": "imagenes/nature/producto_48.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "2.50€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "50.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Adult Medium Maxi Pavo pienso para perros",
+    "imagen": "imagenes/nature/producto_49.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "25.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "111.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Medium/Maxi Adult buey sobre para perros",
+    "imagen": "imagenes/nature/producto_50.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "78.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 20 g Meat Bites Bocaditos de Pavo Liofilizado para perros",
+    "imagen": "imagenes/nature/producto_51.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "20g",
+        "precio": "1.50€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Adult pollo y ganso sobre para gatos",
+    "imagen": "imagenes/nature/producto_52.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.50€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "34.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Toppers Pollo Liofilizado para perros",
+    "imagen": "imagenes/nature/producto_53.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.50€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "16.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Adult Pollo y Salmón Sobres en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_54.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.99€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "22.98€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety 300 g Medium/Maxi Adult buey sobre para perros",
+    "imagen": "imagenes/nature/producto_55.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "300g",
+        "precio": "3.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Meat Chunks Pollo Liofilizado para perros",
+    "imagen": "imagenes/nature/producto_56.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.50€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "23.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos de Pavo Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_57.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Kitten Bocaditos de Salmon Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_58.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Puppy Medium Maxi Pollo pienso para cachorros",
+    "imagen": "imagenes/nature/producto_59.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "24.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "113.98€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Kitten Pescado Blanco pienso para gatitos",
+    "imagen": "imagenes/nature/producto_60.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "14.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "29.99€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Original Adult Mini Buey en paté sobre para perros",
+    "imagen": "imagenes/nature/producto_61.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "2.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "50.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grain Sterilized Pescado Blanco pienso para gatos",
+    "imagen": "imagenes/nature/producto_62.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "14.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "31.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos de Bacalao en Salsa Sobre para gatos adultos",
+    "imagen": "imagenes/nature/producto_63.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Kitten Bocaditos de Pollo Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_64.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "32.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Meat Chunks Buey liofilizado para perros",
+    "imagen": "imagenes/nature/producto_65.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "4.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "23.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Adult Bocaditos de Pescado del Océano Sobre en Salsa para gatos",
+    "imagen": "imagenes/nature/producto_66.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "1.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "29.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Toppers Adult Cordero para perros",
+    "imagen": "imagenes/nature/producto_67.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.95€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "16.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos Deli Snacks Adult Pollo y Cerdo para perros",
+    "imagen": "imagenes/nature/producto_68.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "2.95€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "11.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos Deli Snacks Puppy Pollo y Cerdo para perros",
+    "imagen": "imagenes/nature/producto_69.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "2.95€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "11.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Toppers Buey Liofilizado para perros",
+    "imagen": "imagenes/nature/producto_70.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.95€"
+      },
+      {
+        "unidad": "Pack 24 sobres",
+        "precio": "18.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Healthy Grains Adult Medium Maxi Pescado Blanco pienso para perros",
+    "imagen": "imagenes/nature/producto_71.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "peso": "1.25kg",
+        "precio": "22.95€"
+      },
+      {
+        "peso": "7kg",
+        "precio": "71.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Complete Food Mini Pavo Liofilizado Pienso para perros",
+    "imagen": "imagenes/nature/producto_72.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "Liofilizado",
+        "precio": "7.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Bocaditos Deli Snacks Adult Pollo, Cordero y Cerdo para perros",
+    "imagen": "imagenes/nature/producto_73.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "2.95€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "11.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Toppers Adult Pavo para perros",
+    "imagen": "imagenes/nature/producto_74.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "1 sobre",
+        "precio": "3.95€"
+      },
+      {
+        "unidad": "Pack 12 sobres",
+        "precio": "16.95€"
+      }
+    ]
+  },
+  {
+    "nombre": "Nature's Variety Complete Food Mini Pollo Liofilizado pienso para perros",
+    "imagen": "imagenes/nature/producto_75.jpg",
+    "url": "",
+    "variantes": [
+      {
+        "unidad": "Liofilizado",
+        "precio": "7.99€"
+      }
+    ]
+  }
+]

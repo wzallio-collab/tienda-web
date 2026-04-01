@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Tutto Mascotas</title>
+
+<style>
+:root {
+  --green: #00493f;
+  --light-green: #5bc89c;
+  --white: #ffffff;
+  --bg: #f2f5f3;
+  --darkred: #c71f3b;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: var(--bg);
+  color: #1a1a1a;
+}
+
+/* 1. Estilo para el precio anterior (Tachado) */
+.old-price {
+  display: block;
+  font-size: 10px; /* Pequeño para que no robe espacio */
+  color: #565959;  /* Gris oscuro tipo Amazon */
+  text-decoration: line-through; /* TACHADO */
+  margin-bottom: -2px;
+}
+
+/* 2. Estilo para el porcentaje de ahorro */
+.savings {
+  color: #CC0C39; /* Rojo de oferta */
+  font-size: 12px;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+/* 3. Ajuste para el precio actual */
+.price {
+  font-size: 15px;
+  font-weight: 800;
+  color: #111; /* Negro fuerte para el precio final */
+  margin: 0;
+}
+
+/* Contenedor para que el % y el precio salgan en la misma línea */
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  min-height: 100vh;
+  padding-bottom: 90px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+  min-height: 80px;
+  background: var(--green);
+  color: var(--white);
+  position: relative;
+  z-index: 1;
+}
+
+
+.header-content {
+  display: none;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.header-text {
+  display: none;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.header-text p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.header .logo {
+  width: 280px;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  border: none;
+  padding: 5px;
+  box-shadow: none;
+}
+
+.header .logo {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 18px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  box-shadow: none;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  min-height: 100vh;
+  padding-top: 12px;
+  padding-bottom: 90px;
+}
+
+.top-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.top-logo-img {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+}
+
+.whatsapp-icon,
+.call-icon,
+.map-icon {
+  width: 22px; /* 👈 icono más pequeño */
+  height: auto;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.header p {
+  margin: 2px 0 0;
+  font-size: 12px;
+  opacity: .9;
+}
+
+.offer {
+  background: #fff;
+  margin: 10px;
+  padding: 8px 12px; /* 👈 menos espacio interno */
+  border-radius: 12px;
+  border: 3px solid var(--darkred);
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,.10);
+}
+
+.offer-header {
+  font-size: 12px;
+  font-weight: 700;
+  color: #c71f3b;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.offer h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #1a1a1a;
+}
+
+.offer-desc {
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: #666;
+  line-height: 1.4;
+}
+
+.offer-timer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+
+.timer-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.clock {
+  font-size: 8px; /* 👈 más pequeño */
+}
+
+.timer-label {
+  font-size: 8px; /* 👈 texto "Termina en" */
+  font-weight: 600;
+}
+
+.timer-value {
+  font-size: 8px; /* 👈 tiempo */
+  font-weight: 700;
+  color: var(--green);
+}
+
+.btn-small {
+  background: var(--light-green);
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.timer-label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.timer-value {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.timer {
+  margin: 12px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.btn,
+.book {
+  background: var(--light-green);
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  padding: 15px 16px; /* Un poco más de relleno para que se vea bien */
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: block;      /* Importante: para que ocupe su propia línea */
+  text-align: center;  /* Centra el texto */
+  text-decoration: none;
+  margin: 20px 14px 40px 14px; /* 20px arriba y 40px abajo para separarlo del borde del móvil */
+  position: relative;  /* Asegura que NO flote sobre el contenido */
+}
+
+.btn { width: 100%; }
+
+.quick {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px 14px;
+}
+
+.quick-link {
+  text-decoration: none;
+  color: inherit;
+  flex: 1;
+}
+
+.quick .item {
+  background: #fff;
+  flex: 1;
+  border-radius: 14px;
+  padding: 6px 4px; /* 👈 menos alto */
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* 👈 centra horizontal */
+  justify-content: center; /* 👈 centra vertical */
+}
+
+.quick .icon {
+  width: 40px;   /* 👈 más pequeño */
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  margin-bottom: 4px;
+}
+
+.products {
+  margin: 0 5px;
+  padding-bottom: 10px;
+  display: grid;
+  /* Cambiamos el 2 por un 3 */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 6px; /* Espacio pequeño para que quepan bien en el móvil */
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 8px;
+}
+
+.card img {
+  width: 100%;
+  height: 90px; /* Altura ideal para 3 columnas */
+  object-fit: contain; 
+  padding: 5px;
+  background: #fff;
+}
+
+.card p {
+  margin: 4px 5px;
+  font-size: 10px; /* Letra pequeña para que quepan los nombres */
+  line-height: 1.2;
+  height: 36px;    /* Fuerza a que todos los nombres ocupen 3 líneas */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.price {
+  font-size: 12px;
+  margin: 2px 0 6px;
+  font-weight: 800;
+  color: #0f5c4b;
+}
+
+.buy-btn {
+  display: flex;        /* Usamos flex para centrar mejor */
+  align-items: center;
+  justify-content: center;
+  margin: 5px 8px 10px; /* Margen para que no toque los bordes */
+  padding: 6px 4px;     /* Mucho más estrecho */
+  background: #25D366;
+  color: white;
+  font-weight: 700;
+  border-radius: 8px;   /* Bordes más suaves */
+  text-decoration: none;
+  font-size: 11px;      /* Letra más pequeña y fina */
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+/* Efecto al pulsar para que parezca una app real */
+.buy-btn:active {
+  transform: scale(0.95);
+}
+
+
+@media (max-width: 440px) {
+  .container { max-width: 100%; }
+  .header h1 { font-size: 20px; }
+  .offer h2 { font-size: 20px; }
+  .quick .icon { width: 48px; height: 48px; font-size: 24px; }
+}
+
+.header {
+  min-height: 0 !important; 
+  height: auto !important;
+  padding: 20px 0 !important; /* Más espacio arriba y abajo para que no se vea apretado */
+  display: flex !important;
+  justify-content: center !important;
+  overflow: visible !important; /* ¡ESTO EVITA QUE SE CORTE EL TEXTO! */
+  width: 100% !important;
+}
+
+.header .logo {
+  width: 270px !important;    /* Un tamaño intermedio perfecto */
+  height: auto !important;
+  max-width: 92% !important;  /* Deja margen a los lados para que no toque los bordes del móvil */
+  display: block !important;
+  margin: 0 auto !important;
+  object-fit: contain !important; 
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1)); /* Le da un toque profesional */
+}
+
+.container {
+  max-width: 440px !important; /* Ensanchamos un pelín el contenedor del móvil */
+}
+.card img {
+  height: 150px;
+}
+
+.card p {
+  margin: 6px 8px;
+  font-size: 13px;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.card {
+  padding-bottom: 10px;
+}
+.buy-btn {
+  display: block;
+  margin: 8px 10px 12px;
+  padding: 10px;
+  background: #25D366;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  text-align: center;
+}
+.quick .item div:last-child {
+  font-size: 10px;
+  margin-top: 2px;
+  font-weight: 500;
+  color: #555;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+  <div class="logo-wrapper">
+    <img src="imagenes/logo.png" alt="Logo Tutto Mascotas" class="logo">
+  </div>
+</header>
+
+<!-- Si tu logo es blanco/transparente, se visibiliza mejor con marco oscuro -->
+
+<section class="offer">
+  <div class="offer-header">OFERTA DE HOY</div>
+  <h2 id="offer-title">¡Viernes VIP! -5% en Accesorios 💎</h2>
+  <p class="offer-desc" id="offer-desc"></p>
+  <div class="offer-timer">
+  <div class="timer-left">
+    <span class="clock">⏰</span>
+    <span class="timer-label">Termina en:</span>
+    <span class="timer-value" id="timer">00:00:00</span>
+  </div>
+
+  <a href="https://wa.me/34640666929?text=Quiero%20el%20cupón%20🔥"
+     target="_blank"
+     class="btn-small">
+     Reclama Cupón
+  </a>
+</div>
+</section>
+
+<section class="quick">
+  <a href="tel:+34640666929" class="quick-link">
+    <div class="item">
+      <div class="icon">
+        <img src="imagenes/llamada.png" class="call-icon">
+      </div>
+      <div>Llamar</div>
+    </div>
+  </a>
+
+  <a href="whatsapp://send?phone=34640666929" class="quick-link">
+    <div class="item">
+      <div class="icon">
+        <img src="imagenes/a_mi_whatsapp.png" class="whatsapp-icon">
+      </div>
+      <div>WhatsApp</div>
+    </div>
+  </a>
+
+  <a href="https://maps.app.goo.gl/1fmhFahKjyRm6Hm48" target="_blank" class="quick-link">
+    <div class="item">
+      <div class="icon">
+        <img src="imagenes/mapa.png" class="map-icon">
+      </div>
+      <div>Ubicación</div>
+    </div>
+  </a>
+</section>
+
+<section class="products" id="productos"></section>
+</div>
+<a href="https://wa.me/34640666929?text=Quiero%20cita%20de%20peluquería%20para%20mi%20perruno(a)%20✂️%20" target="_blank" class="book">Reservar Cita</a>
+
+<script>
+// Ofertas por día
+const offersByDay = {
+  1: '¡Lunes de Paseo! - 5% en Correas 🐕',
+  2: '¡Martes Comilón! - 5% en Pienso 🦴',
+  3: '¡Miércoles de Belleza! - 5% en Corte ✂️',
+  4: '¡Jueves de Premios! - 5% en Snacks 🦴',
+  5: '¡Viernes VIP! - 5% en Accesorios 💎',
+  6: '¡Sábado Especial! - 5% en Juguetes 🎾',
+  0: '¡Domingo Relax! - 5% en Camas 🛏️'
+};
+
+function updateDailyOffer() {
+  const today = new Date();
+  const dayOfWeek = today.getDay();
+  const offerTitle = document.getElementById('offer-title');
+  if (offerTitle) {
+    offerTitle.textContent = offersByDay[dayOfWeek];
+  }
+}
+
+function startRealTimer() {
+  const timerEl = document.getElementById('timer');
+
+  function updateTimer() {
+    const now = new Date();
+    const end = new Date();
+
+    // Fin del día (23:59:59)
+    end.setHours(23, 59, 59, 999);
+
+    const diff = end - now;
+
+    const h = String(Math.floor(diff / 1000 / 60 / 60)).padStart(2, '0');
+    const m = String(Math.floor((diff / 1000 / 60) % 60)).padStart(2, '0');
+    const s = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+
+    timerEl.textContent = `${h}:${m}:${s}`;
+  }
+
+  setInterval(updateTimer, 1000);
+  updateTimer();
+}
+
+// INICIAR TIMER REAL
+startRealTimer();
+updateDailyOffer();
+function updateFakeSocialProof() {
+  const el = document.getElementById("offer-desc");
+
+  const personas = Math.floor(Math.random() * 12) + 1;
+
+  if (personas <= 3) {
+    el.textContent = `Solo hoy. Quedan pocas unidades. ${personas} personas lo están viendo ahora.`;
+  } else {
+    el.textContent = `Solo hoy. Unidades limitadas. Más de ${personas} personas ya lo han reclamado.`;
+  }
+}
+
+// ACTIVAR MENSAJE DINÁMICO
+updateFakeSocialProof();
+// ✅ PRODUCTOS (TU TIENDA)
+const productos = [
+  {
+    nombre: "Cama 110x75cm",
+    precio: 59.95,
+    imagen: "imagenes/cama.jpg",
+    descripcion: "Cama Impermeable Ortopédica.", // 👈 AQUÍ FALTABA LA COMA
+    precio_anterior: 79.95,
+    descuento: 25
+  },
+  {
+    nombre: "Collar 33x45cm XTRM",
+    precio: 10.95,
+    imagen: "imagenes/collar.jpg",
+    descripcion: "Collar elegante y cómodo.",
+    precio_anterior: 14.95, // Añadido para que no de error
+    descuento: 27
+  },
+  {
+    nombre: "Rascador 33x88cm alto",
+    precio: 49.95,
+    imagen: "imagenes/rascadores.jpg",
+    descripcion: "Cueva en la base y dos plataformas.",
+    precio_anterior: 69.95, // Añadido para que no de error
+    descuento: 28
+  }
+];
+
+
+// ✅ CONTENEDOR (ANTES DE USARLO)
+const contenedor = document.getElementById("productos");
+
+contenedor.innerHTML = "";
+
+// ✅ MOSTRAR PRODUCTOS
+productos.forEach(p => {
+  contenedor.innerHTML += `
+  <div class="card">
+      <img src="${p.imagen}" alt="${p.nombre}" onerror="this.src='imagenes/default.jpg'">
+      
+      <p class="product-name">${p.nombre}</p>
+      
+      <!-- Bloque de Precio Estilo Amazon -->
+      <div class="price-container">
+        <span class="old-price">Antes ${p.precio_anterior || '79.95'}€</span>
+        
+        <div class="price-row" style="display: flex; align-items: center; justify-content: center; gap: 5px;">
+          <span class="savings">-${p.descuento || '25'}%</span>
+          <span class="price">${p.precio}€</span>
+        </div>
+      </div>
+
+      <a href="https://wa.me/34640666929?text=Quiero%20comprar:%20${encodeURIComponent(p.nombre)}%20por%20${p.precio}€"
+         target="_blank"
+         class="buy-btn">
+         Comprar ahora
+      </a>
+    </div>
+  `;
+});
+</script>
+</body>
+</html>

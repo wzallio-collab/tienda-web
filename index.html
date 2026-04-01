@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Tutto Mascotas</title>
+<link rel="icon" sizes="16x16" href="favicon-16.png">
+<link rel="icon" sizes="32x32" href="favicon-32.png">
+<link rel="icon" sizes="64x64" href="favicon-64.png">
+<style>
+:root {
+  --green: #00493f;
+  --light-green: #5bc89c;
+  --white: #ffffff;
+  --bg: #f2f5f3;
+  --darkred: #c71f3b;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: var(--bg);
+  color: #1a1a1a;
+}
+/* ===== MARCAS SCROLL (TIPO APP) ===== */
+
+.brands {
+  margin: 15px 10px;
+}
+
+.brands-title {
+  font-size: 15px;
+  font-weight: 800;
+  text-align: center;
+  background: linear-gradient(90deg, #00493f, #5bc89c);
+  background-clip: text;              /* estándar */
+-webkit-background-clip: text;      /* compatibilidad */
+
+color: transparent;                 /* estándar */
+-webkit-text-fill-color: transparent; /* compatibilidad */
+}
+
+.brands-scroll {
+  display: flex;
+  justify-content: center; /* 🔥 centra horizontal */
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 4px;
+}
+
+.brands-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.brand {
+  min-width: 90px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  flex-shrink: 0;
+}
+
+.brand img {
+  height: 20px;
+  width: auto;
+  object-fit: contain;
+}
+/* --- ESTILOS DE PRECIOS ESTILO AMAZON --- */
+.price-container {
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 2px 0;
+}
+
+.old-price {
+  display: block;
+  font-size: 10px;
+  color: #565959;
+  text-decoration: line-through;
+  margin-bottom: -2px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.savings {
+  color: #CC0C39;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.price {
+  font-size: 14px;
+  font-weight: 800;
+  color: #111;
+  margin: 0 !important;
+}
+
+/* --- CONTENEDOR Y HEADER --- */
+.container {
+  max-width: 440px;
+  margin: auto;
+  min-height: 100vh;
+  padding-top: 0;
+  padding-bottom: 20px;
+}
+
+.header {
+  background: var(--green);
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.header .logo {
+  width: 220px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* --- SECCIÓN OFERTA Y QUICK LINKS --- */
+.offer {
+  background: #fff;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 3px solid var(--darkred);
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.offer h2 { margin: 5px 0; font-size: 18px; color: #1a1a1a; }
+.offer-header { font-size: 11px; font-weight: 700; color: #c71f3b; letter-spacing: 1px; }
+.offer-desc { font-size: 11px; color: #666; margin-bottom: 8px; }
+
+.offer-timer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.timer-value { font-size: 14px; font-weight: 800; color: var(--green); }
+.btn-small { background: var(--light-green); padding: 6px 10px; font-size: 12px; border-radius: 8px; text-decoration: none; color: #000; font-weight: 700; }
+
+.quick {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 10px;
+}
+
+.quick-link { text-decoration: none; color: inherit; flex: 1; }
+.quick .item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 8px 4px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quick .icon { width: 40px; height: 40px; border-radius: 50%; background: var(--bg); display: flex; align-items: center; justify-content: center; margin-bottom: 4px; }
+.quick .icon img { width: 22px; height: auto; }
+.quick .item div:last-child { font-size: 11px; font-weight: 600; color: #333; }
+
+/* --- GRILLA DE PRODUCTOS (3 COLUMNAS) --- */
+.products {
+  margin: 0 6px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 5px;
+}
+
+.card img {
+  width: 100%;
+  height: 85px;
+  object-fit: contain;
+  padding: 5px;
+}
+
+.product-name {
+  margin: 4px 5px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+  height: 36px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+/* --- BOTÓN DE COMPRA COMPACTO --- */
+.buy-btn {
+  display: block;
+  margin: 2px 5px 6px;
+  padding: 6px 2px;
+  background: #25D366;
+  color: white;
+  font-weight: 700;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 9px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.buy-btn:active { transform: scale(0.95); }
+
+/* --- BOTÓN RESERVAR (AL FINAL) --- */
+.book {
+  background: var(--light-green);
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  margin: 20px 10px 40px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header class="header">
+    <img src="imagenes/logo.png" alt="Logo Tutto Mascotas" class="logo">
+  </header>
+
+  <section class="offer">
+    <div class="offer-header">OFERTA DE HOY</div>
+    <h2 id="offer-title">Cargando oferta...</h2>
+    <p class="offer-desc" id="offer-desc"></p>
+    <div class="offer-timer">
+      <div style="display:flex; align-items:center; gap:5px;">
+        <span style="font-size:14px;">⏰</span>
+        <span style="font-size:11px; font-weight:600;">Termina en:</span>
+        <span id="timer" class="timer-value">00:00:00</span>
+      </div>
+      <a href="https://wa.me/34640666929?text=Quiero%20el%20cupón%20🔥" target="_blank" class="btn-small">Reclama Cupón</a>
+    </div>
+  </section>
+
+  <section class="quick">
+    <a href="tel:+34640666929" class="quick-link">
+      <div class="item">
+        <div class="icon"><img src="imagenes/llamada.png"></div>
+        <div>Llamar</div>
+      </div>
+    </a>
+    <a href="whatsapp://send?phone=34640666929" class="quick-link">
+      <div class="item">
+        <div class="icon"><img src="imagenes/a_mi_whatsapp.png"></div>
+        <div>WhatsApp</div>
+      </div>
+    </a>
+    <a href="https://maps.app.goo.gl/1fmhFahKjyRm6Hm48" target="_blank" class="quick-link">
+      <div class="item">
+        <div class="icon"><img src="imagenes/mapa.png"></div>
+        <div>Ubicación</div>
+      </div>
+    </a>
+  </section>
+
+  <section class="products" id="productos"></section>
+<section class="brands">
+  <h3 class="brands-title">🛒 Explora ofertas exclusivas en marcas seleccionadas</h3>
+
+  <div class="brands-scroll">
+    <a href="tienda-natures.html" class="brand">
+  <img src="imagenes/naturesvariety.png">
+</a>
+
+<a href="tienda-acana.html" class="brand">
+  <img src="imagenes/acana.png">
+</a>
+
+<a href="tienda-orijen.html" class="brand">
+  <img src="imagenes/orijen.png">
+</a>
+  </div>
+</section>
+  <a href="https://wa.me/34640666929?text=Hola%20quiero%20cita%20de%20peluquería%20para%20mi%20perruno(a)%20✂️%20" target="_blank" class="book">Reservar Cita</a>
+</div>
+
+<script>
+const offersByDay = {
+  1: '¡Lunes de Paseo! -5% en Correas 🐕',
+  2: '¡Martes Comilón! -5% en Pienso 🦴',
+  3: '¡Miércoles de Belleza! -5% en Corte ✂️',
+  4: '¡Jueves de Premios! -5% en Snacks 🦴',
+  5: '¡Viernes VIP! -5% en Accesorios 💎',
+  6: '¡Sábado Especial! -5% en Juguetes 🎾',
+  0: '¡Domingo Relax! -5% en Camas 🛏️'
+};
+
+function updateDailyOffer() {
+  const day = new Date().getDay();
+  document.getElementById('offer-title').textContent = offersByDay[day];
+}
+
+function startTimer() {
+  const timerEl = document.getElementById('timer');
+  setInterval(() => {
+    const now = new Date();
+    const end = new Date().setHours(23, 59, 59, 999);
+    const diff = end - now;
+    const h = String(Math.floor(diff / 3600000)).padStart(2, '0');
+    const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+    const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+    timerEl.textContent = `${h}:${m}:${s}`;
+  }, 1000);
+}
+
+function updateSocialProof() {
+  const personas = Math.floor(Math.random() * 12) + 1;
+  document.getElementById("offer-desc").textContent = `Solo hoy. Unidades limitadas. ${personas} personas lo están viendo ahora.`;
+}
+
+const productos = [
+  {
+    nombre: "Cama 110x75cm Impermeable",
+    precio: 59.95,
+    precio_anterior: 79.95,
+    descuento: 25,
+    imagen: "imagenes/cama.jpg"
+  },
+  {
+    nombre: "Collar 33x45cm XTRM Estilo",
+    precio: 10.95,
+    precio_anterior: 14.95,
+    descuento: 27,
+    imagen: "imagenes/collar.jpg"
+  },
+  {
+    nombre: "Rascador 88cm alto 3 Niveles",
+    precio: 49.95,
+    precio_anterior: 69.95,
+    descuento: 28,
+    imagen: "imagenes/rascadores.jpg"
+  }
+];
+
+function renderProductos() {
+  const contenedor = document.getElementById("productos");
+
+  contenedor.innerHTML = productos.map(p => `
+    <div class="card">
+      <img src="${p.imagen}" onerror="this.src='imagenes/default.jpg'">
+      
+      <p class="product-name">${p.nombre}</p>
+
+      <div class="price-container">
+        <span class="old-price">Antes ${p.precio_anterior || ''}€</span>
+        <div class="price-row">
+          <span class="savings">-${p.descuento || 0}%</span>
+          <span class="price">${p.precio}€</span>
+        </div>
+      </div>
+
+      <a href="https://wa.me/34640666929?text=${encodeURIComponent(`Hola, quiero comprar ${p.nombre} por ${p.precio}€ 🐶`)}"
+         target="_blank"
+         class="buy-btn">
+         Comprar
+      </a>
+
+    </div>
+  `).join('');
+}
+
+
+
+updateDailyOffer();
+startTimer();
+updateSocialProof();
+renderProductos();
+</script>
+</body>
+</html>

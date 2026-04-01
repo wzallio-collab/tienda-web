@@ -1,0 +1,153 @@
+[
+  {
+    "nombre": "Orijen Original pienso para perros",
+    "imagen": "imagenes/orijen/producto_0.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "2kg", "precio": "25.95€" },
+      { "peso": "6kg", "precio": "53.95€" },
+      { "peso": "11.4kg", "precio": "78.95€" }
+    ]
+  },
+
+ {
+    "nombre": "Orijen Original pienso para gatos y gatitos",
+    "imagen": "imagenes/orijen/producto_1.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "1.8kg", "precio": "30.95€" },
+      { "peso": "5.4kg", "precio": "52.95€" }
+      
+    ]
+  },
+  {
+    "nombre": "Orijen Fit&Trim pienso para gatos",
+    "imagen": "imagenes/orijen/producto_2.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "1.8kg", "precio": "33.95€" },
+      { "peso": "5.4kg", "precio": "62.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Guardian 8 Pienso para gatos",
+    "imagen": "imagenes/orijen/producto_3.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "340g", "precio": "7.95€" },
+      { "peso": "1.8kg", "precio": "33.95€" },
+      { "peso": "4.5kg", "precio": "61.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Six Fish pienso para perros",
+    "imagen": "imagenes/orijen/producto_4.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "2kg", "precio": "29.95€" },
+      { "peso": "6kg", "precio": "64.95€" },
+      { "peso": "11kg", "precio": "102.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Senior pienso para perros",
+    "imagen": "imagenes/orijen/producto_5.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "2kg", "precio": "24.95€" },
+      { "peso": "6kg", "precio": "53.95€" },
+      { "peso": "11.4kg", "precio": "89.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Puppy pienso para perros",
+    "imagen": "imagenes/orijen/producto_6.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "2kg", "precio": "23.95€" },
+      { "peso": "6kg", "precio": "52.95€" },
+      { "peso": "11kg", "precio": "87.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Kitten Aves y Pescado pienso para gatitos",
+    "imagen": "imagenes/orijen/producto_7.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "340g", "precio": "9.95€" },
+      { "peso": "1.8kg", "precio": "30.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Six Fish pienso para gatos y gatitos",
+    "imagen": "imagenes/orijen/producto_8.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "1.8kg", "precio": "33.95€" },
+      { "peso": "5.4kg", "precio": "65.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Regional Red pienso para perros",
+    "imagen": "imagenes/orijen/producto_9.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "2kg", "precio": "25.95€" },
+      { "peso": "6kg", "precio": "70.95€" },
+      { "peso": "11.4kg", "precio": "118.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Puppy Large pienso para perros",
+    "imagen": "imagenes/orijen/producto_10.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "6kg", "precio": "52.95€" },
+      { "peso": "11kg", "precio": "92.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Fit&Trim pienso para perros",
+    "imagen": "imagenes/orijen/producto_11.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "6kg", "precio": "57.95€" },
+      { "peso": "11.4kg", "precio": "98.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Regional Red pienso para gatos y gatitos",
+    "imagen": "imagenes/orijen/producto_12.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "1.8kg", "precio": "37.95€" },
+      { "peso": "5.4kg", "precio": "76.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Marine Fish pienso para perros de razas pequeñas",
+    "imagen": "imagenes/orijen/producto_13.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "1.8kg", "precio": "34.95€" },
+      { "peso": "4.5kg", "precio": "65.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Large Breed Adult Pienso para perros",
+    "imagen": "imagenes/orijen/producto_14.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "11.4kg", "precio": "105.95€" }
+    ]
+  },
+  {
+    "nombre": "Orijen Puppy Small Breed pienso para cachorros",
+    "imagen": "imagenes/orijen/producto_15.jpg",
+    "url": "",
+    "variantes": [
+      { "peso": "1.8kg", "precio": "31.95€" },
+      { "peso": "4.5kg", "precio": "65.95€" }
+    ]
+  }
+]

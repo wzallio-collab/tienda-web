@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutto Mascotas</title>
+
+<style>
+:root {
+  --green: #00493f;
+  --light-green: #5bc89c;
+  --bg: #f2f5f3;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+}
+
+/* 1. ARREGLO DE CUADRÍCULA: Todas las tarjetas de la misma fila miden lo mismo */
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 10px;
+  align-items: stretch; 
+}
+
+/* 2. ARREGLO DE TARJETA: Contenido distribuido para que el botón siempre esté abajo */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Empuja el botón al final */
+}
+
+/* 3. ARREGLO DE TÍTULO: Altura fija para que no empujen el resto del contenido */
+.product-name {
+  font-size: 12px;
+  margin: 8px 0;
+  height: 44px; /* Ajuste para ~3 líneas */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-height: 1.2;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain; /* Cambiado a contain para ver el producto completo */
+  background: #fff;
+}
+
+.price {
+  font-weight: bold;
+  color: #0f5c4b;
+  margin: 5px 0;
+}
+
+.selector {
+  margin: 6px 0;
+  padding: 6px;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 12px;
+}
+
+.buy-btn {
+  display: block;
+  margin-top: auto; /* Refuerza la posición inferior */
+  padding: 8px;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* --- Resto de estilos del header y footer --- */
+.header { background: var(--green); text-align: center; padding: 15px 0; }
+.logo { width: 200px; }
+.container { max-width: 800px; margin: auto; padding-bottom: 100px; }
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <img src="imagenes/logo.png" class="logo">
+</header>
+<a href="index.html" style="
+  display:block;
+  margin:10px auto;
+  width:max-content;
+  padding:6px 12px;
+  background:#00493f;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:12px;
+  text-align:center;
+">
+⬅ Volver
+</a>
+<div class="container">
+  <section class="products" id="productos"></section>
+</div>
+
+
+
+<script>
+// Mover la función fuera del fetch para que sea global
+function cambiarPrecio(select, index) {
+  const precio = select.value;
+  document.getElementById("precio-" + index).innerText = precio;
+}
+
+fetch("acana.json")
+  .then(res => res.json())
+  .then(productos => {
+    const contenedor = document.getElementById("productos");
+    let html = "";
+
+    productos.forEach((p, index) => {
+      let precioInicial = "";
+      let selectorHtml = "";
+
+      if (p.variantes && p.variantes.length > 0) {
+  precioInicial = p.variantes[0].precio;
+  selectorHtml = `
+    <select onchange="cambiarPrecio(this, ${index})" class="selector">
+      ${p.variantes.map(v => {
+        const etiqueta = v.peso || v.cantidad || v.unidad || "Unidad";
+        return `<option value="${v.precio}">${etiqueta} - ${v.precio}</option>`;
+      }).join("")}
+    </select>
+  `;
+} else {
+  precioInicial = p.precio || "Consultar";
+  selectorHtml = `<div style="height:32px; margin:6px 0;"></div>`;
+}
+
+      html += `
+        <div class="card">
+          <div>
+            <img src="${p.imagen}" loading="lazy" onerror="this.src='imagenes/default.jpg'">
+            <div class="product-name">${p.nombre}</div>
+            <p style="font-size:11px; color:#777; margin: 2px 0;">Producto disponible</p>
+          </div>
+          
+          <div>
+            <div class="price" id="precio-${index}">${precioInicial}</div>
+            ${selectorHtml}
+            <a href="https://wa.me/34640666929?text=Quiero%20comprar:%20${encodeURIComponent(p.nombre)}"
+               target="_blank"
+               class="buy-btn">
+               Comprar por WhatsApp
+            </a>
+          </div>
+        </div>
+      `;
+    });
+
+    contenedor.innerHTML = html;
+  })
+  .catch(err => console.error("Error:", err));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,375 @@
+[
+  {
+  "nombre": "Acana Adult pienso para perros",
+  "imagen": "imagenes/acana/producto_0.jpg",
+  "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "19.95€" },
+    { "peso": "6kg", "precio": "41.95€" },
+    { "peso": "11.4kg", "precio": "69.95€" },
+    { "peso": "17kg", "precio": "85.95€" }
+  ]
+},
+  {
+    "nombre": "Acana Light & Fit pienso para perros",
+    "precio": "19.59€-141.49€",
+    "imagen": "imagenes/acana/producto_1.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "19.95€" },
+    { "peso": "6kg", "precio": "44.95€" },
+    { "peso": "11.4kg", "precio": "72.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Classics Prairie Poultry pienso para perros",
+    "precio": "17.49€-140.51€",
+    "imagen": "imagenes/acana/producto_2.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "17.95€" },
+    { "peso": "9.7kg", "precio": "52.95€" },
+    { "peso": "14.5kg", "precio": "71.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Adult Large Breed pienso para perros",
+    "precio": "72.89€-193.63€",
+    "imagen": "imagenes/acana/producto_3.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "11.4kg", "precio": "72.95€" },
+    { "peso": "17kg", "precio": "98.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Senior pienso para perros",
+    "precio": "19.59€-141.30€",
+    "imagen": "imagenes/acana/producto_4.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "19.95€" },
+    { "peso": "6kg", "precio": "44.95€" },
+    { "peso": "11.4kg", "precio": "72.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Singles Grass-Fed Cordero pienso para perros",
+    "precio": "23.69€-171.09€",
+    "imagen": "imagenes/acana/producto_5.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "23.95€" },
+    { "peso": "6kg", "precio": "51.95€" },
+    { "peso": "11.4kg", "precio": "87.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Adult Small Breed pienso para perros",
+    "precio": "19.39€-87.00€",
+    "imagen": "imagenes/acana/producto_6.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "19.95€" },
+    { "peso": "6kg", "precio": "44.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana HP Pacífica pienso para perros",
+    "precio": "22.09€-174.81€",
+    "imagen": "imagenes/acana/producto_7.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "22.95€" },
+    { "peso": "6kg", "precio": "54.95€" },
+    { "peso": "11.4kg", "precio": "89.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Classics Red Meat pienso para perros",
+    "precio": "18.49€-153.06€",
+    "imagen": "imagenes/acana/producto_8.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "18.95€" },
+    { "peso": "9.7kg", "precio": "59.95€" },
+    { "peso": "14.5kg", "precio": "78.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Classics Wild Coast Pescado pienso para perros",
+    "precio": "19.49€-162.46€",
+    "imagen": "imagenes/acana/producto_9.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "19.95€" },
+    { "peso": "9.7kg", "precio": "60.95€" },
+    { "peso": "14.5kg", "precio": "82.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Puppy Large Breed pienso para perros",
+    "precio": "72.89€-193.63€",
+    "imagen": "imagenes/acana/producto_10.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "11.4kg", "precio": "72.95€" },
+    { "peso": "17kg", "precio": "98.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana HP Wild Prairie pienso para gatos y gatitos",
+    "precio": "26.89€-88.77€",
+    "imagen": "imagenes/acana/producto_11.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "1.8kg", "precio": "26.95€" },
+    { "peso": "4.5kg", "precio": "45.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Indoor Entrée pienso para gatos de interior",
+    "precio": "18.89€-42.49€",
+    "imagen": "imagenes/acana/producto_12.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "1.8kg", "precio": "18.95€" },
+    { "peso": "4.5kg", "precio": "42.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Puppy & Junior pienso para perros",
+    "precio": "19.29€-192.65€",
+    "imagen": "imagenes/acana/producto_13.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "19.95€" },
+    { "peso": "6kg", "precio": "44.95€" },
+    { "peso": "11.4kg", "precio": "72.95€" },
+    { "peso": "17kg", "precio": "98.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana HP Pacífica pienso para gatos y gatitos",
+    "precio": "26.19€-97.39€",
+    "imagen": "imagenes/acana/producto_14.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "1.8kg", "precio": "26.95€" },
+    { "peso": "4.5kg", "precio": "49.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Sport & Agility pienso para perros",
+    "precio": "72.49€-193.82€",
+    "imagen": "imagenes/acana/producto_15.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "11.4kg", "precio": "72.95€" },
+    { "peso": "17kg", "precio": "98.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana HP Grasslands pienso para gatos y gatitos",
+    "precio": "25.39€-92.88€",
+    "imagen": "imagenes/acana/producto_16.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "1.8kg", "precio": "25.95€" },
+    { "peso": "4.5kg", "precio": "47.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana First Feast pienso para gatitos",
+    "precio": "5.29€-38.40€",
+    "imagen": "imagenes/acana/producto_17.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "340g", "precio": "5.95€" },
+    { "peso": "1.8kg", "precio": "19.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Puppy Small Breed pienso para perros",
+    "precio": "19.49€-86.81€",
+    "imagen": "imagenes/acana/producto_18.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "19.95€" },
+    { "peso": "6kg", "precio": "44.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana HP Wild Prairie pienso para perros",
+    "precio": "20.69€-163.05€",
+    "imagen": "imagenes/acana/producto_19.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "20.95€" },
+    { "peso": "6kg", "precio": "50.95€" },
+    { "peso": "11.4kg", "precio": "83.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana HP Grasslands pienso para perros",
+    "precio": "23.49€-181.67€",
+    "imagen": "imagenes/acana/producto_20.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "23.95€" },
+    { "peso": "6kg", "precio": "57.95€" },
+    { "peso": "11.4kg", "precio": "92.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Bountiful pienso para gatos",
+    "precio": "18.89€-83.28€",
+    "imagen": "imagenes/acana/producto_21.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "1.8kg", "precio": "18.95€" },
+    { "peso": "4.5kg", "precio": "42.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Homestead Harvest pienso para gatos",
+    "precio": "5.19€-83.28€",
+    "imagen": "imagenes/acana/producto_22.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "340g", "precio": "5.95€" },
+    { "peso": "1.8kg", "precio": "18.95€" },
+    { "peso": "4.5kg", "precio": "42.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana HP Ranchlands pienso para perros",
+    "precio": "24.99€-195.00€",
+    "imagen": "imagenes/acana/producto_23.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "25.95€" },
+    { "peso": "6kg", "precio": "60.95€" },
+    { "peso": "11.4kg", "precio": "99.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Singles Free-Run Duck pienso para perros",
+    "precio": "25.59€-100.19€",
+    "imagen": "imagenes/acana/producto_24.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "2kg", "precio": "25.95€" },
+    { "peso": "6kg", "precio": "61.95€" },
+    { "peso": "11.4kg", "precio": "100.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85g Premium Paté Cordero lata para gatos",
+    "precio": "1.39€-62.72€",
+    "imagen": "imagenes/acana/producto_25.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85g Premium Paté Salmón y Pollo lata para gatos",
+    "precio": "1.39€-62.72€",
+    "imagen": "imagenes/acana/producto_26.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Singles Yorkshire Pork pienso para perros",
+    "precio": "50.19€-165.60€",
+    "imagen": "imagenes/acana/producto_27.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "6kg", "precio": "50.95€" },
+    { "peso": "11.4kg", "precio": "84.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85 g Premium Paté Cordero lata para gatos",
+    "precio": "1.39€",
+    "imagen": "imagenes/acana/producto_28.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85g Premium Paté Ternera lata para gatos",
+    "precio": "1.39€-62.72€",
+    "imagen": "imagenes/acana/producto_29.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85g Premium Paté Pollo lata para gatos",
+    "precio": "1.39€-62.72€",
+    "imagen": "imagenes/acana/producto_30.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Highest Protein Indoor Pollo Salmón y Trucha Pienso para gatos",
+    "precio": "30.59€-60.59€",
+    "imagen": "imagenes/acana/producto_31.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "1.8kg", "precio": "30.95€" },
+    { "peso": "4.5kg", "precio": "60.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85 g Premium Paté Pollo lata para gatos",
+    "precio": "1.39€",
+    "imagen": "imagenes/acana/producto_32.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85g Premium Paté Atún y Pollo lata para gatos",
+    "precio": "1.39€-62.72€",
+    "imagen": "imagenes/acana/producto_33.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana 85g Premium Paté Pollo y Pescado lata para gatitos",
+    "precio": "1.39€-62.72€",
+    "imagen": "imagenes/acana/producto_34.jpg",
+    "url": "",
+  "variantes": [
+    { "cantidad": "12und", "precio": "16.95€" },
+    { "cantidad": "24und", "precio": "32.95€" }
+  ]
+  },
+  {
+    "nombre": "Acana Highest Protein Pollo Pavo y Salmón pienso para gatitos",
+    "imagen": "imagenes/acana/producto_35.jpg",
+    "url": "",
+  "variantes": [
+    { "peso": "1.8kg", "precio": "29.95€" }
+  ]
+  }
+]
